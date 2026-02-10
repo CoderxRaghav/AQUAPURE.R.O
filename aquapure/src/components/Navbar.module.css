@@ -8,12 +8,16 @@
   top: 0;
   left: 0;
   width: 100%;
+  min-height: 80px;
+  height: auto;
 
-  z-index: 1000;        /* higher than background */
-  background: rgba(255, 255, 255, 0.95); /* solid-ish */
+  z-index: 9999;        /* ensure navbar always on top */
+  background: #ffffff;  /* solid white */
 
-  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   transition: background-color 0.15s ease, box-shadow 0.15s ease;
+  display: flex;
+  align-items: center;
 }
 
 .container {
@@ -23,6 +27,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  width: 100%;
+  min-height: 60px;
 }
 
 .logoWrapper {

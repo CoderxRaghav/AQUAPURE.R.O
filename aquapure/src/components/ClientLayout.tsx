@@ -21,6 +21,7 @@
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 export default function ClientLayout({
   children,
@@ -31,6 +32,7 @@ export default function ClientLayout({
     <>
       <Navbar />
       {children}
+      <WhatsAppButton />
       <Footer />
     </>
   );
